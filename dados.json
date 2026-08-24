@@ -1,0 +1,40 @@
+{
+   
+    "nome1":"Nome: sabrina-carpenter",
+    "album1": "Albúm: Short n' Sweet ",
+    "style1": "Estilo: Sabrina carpenter canta música pop, com um estilo leve, divertido e moderno.",
+    "price1": "Preço: R$  R$ 1.093,00",
+    "image1": "<img src='img/Sabrina-Carpenter.jpg' width='100px'>",
+
+   
+    "nome2":"Nome: Ariana Grande",
+    "album2": " Albúm: Thank U, Next ",
+    "style2": "Estilo:As músicas de Ariana canta pop e mistura batidas com o moderno com influências marcantes do R&B contemporâneo, soul e elementos eletrônicos. ",
+    "price2": " Preço: R$  R$  3.100",
+    "image2": "<img src='img/Ariana-Grande.jpg' width='100px'>",
+
+   
+
+    "nome3":" Nome: Taylor Swift",
+    "album3": "Albúm: Lover ",
+    "style3": "Estilo: Taylor Swift canta principalmente pop, country e folk/indie pop. Suas músicas falam muito sobre amor, coração partido, vida pessoal, amizades e experiências de crescimento, com letras que contam histórias reais ou poéticas. ",
+    "price3": "Preço: R$ 1.050,00 ",
+    "image3": "<img src='img/Taylor-Swift.jpg' width='100px'>",
+
+   
+
+    "nome4":"Nome: Madison Beer",
+    "album4": "Albúm: locket ",
+    "style4": "Estilo: canta pop, R&B e dance-pop. As suas músicas misturam melodias vocais marcantes com letras sentimentais, baladas melancólicas e batidas eletrônicas pop. ",
+    "price4": "Preço: R$  R$ 1.500,00 ",
+    "image4": "<img src='img/Madison-Beer.jpg' width='100px'>",
+
+   
+    "nome5":"Nome: Luan Santana",
+    "album5": " Albúm: COMEBACK",
+    "style5": "Estilo: Santana canta música sertaneja, com forte influência do estilo romântico e do pop sertanejo. Ele também mistura ritmos como arrocha e pop latino em suas canções. ",
+    "price5": "Preço: R$ 420,00",
+    "image5": "<img src='img/Luan-Santana.jpg' width='100px'>"
+
+   
+}
